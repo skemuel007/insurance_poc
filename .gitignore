@@ -1,0 +1,179 @@
+# ============================================================
+# .NET
+# ============================================================
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.vs/
+.vs/
+publish/
+TestResults/
+*.nupkg
+*.snupkg
+**/[Pp]ackages/
+!**/[Pp]ackages/build/
+*.nuspec
+project.lock.json
+project.fragment.lock.json
+artifacts/
+*.dbmdl
+*.jfm
+*.pfx
+*.publishsettings
+orleans.codegen.cs
+AppPackages/
+BundleArtifacts/
+Package.StoreAssociation.xml
+_pkginfo.txt
+*.appx
+*.appxbundle
+*.appxsym
+GeneratedCode/
+_Pvt_Extensions
+*.pidb
+*.sdf
+*.opensdf
+*.cachefile
+*.VC.db
+*.VC.VC.opendb
+*.psess
+*.vsp
+*.vspx
+*.sap
+*.bim.layout
+*.bim_*.settings
+BenchmarkDotNet.Artifacts/
+project.fragment.lock.json
+StyleCopReport.xml
+*.[Cc]ache
+ClientBin/
+[Ss]tyle[Cc]op.*
+~$*
+*~
+*.dbproj.schemaview
+*.jfm
+*.pfx
+*.publishsettings
+node_modules/
+*.lock.user
+*.mdf
+*.ldf
+*.ndf
+*.rdl.data
+*.bim.layout
+*.bim_*.settings
+*.rptproj.rsuser
+*- Backup*.rdl
+*.rptproj.backup
+*.rptproj.rsuser
+ScaffoldingReadMe.txt
+StyleCopReport.xml
+.ncrunchsolution
+*.ncrunchproject
+*.ncrunch*
+*crunch*.local.xml
+*.dotCover
+.axoCover/
+*.coverage
+*.coveragexml
+_NCrunch_*
+MpxjTest/
+Debug/
+Release/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+*.aps
+*.pch
+*.vspscc
+*.vssscc
+.builds
+*.pidb
+*.svclog
+*.scc
+_Codegeneration/
+dmcs.rsp
+*.dotSettings.user
+*.DotSettings.user
+*.nettrace
+*.diagsession
+
+# ============================================================
+# React / Node
+# ============================================================
+frontend/insurance-web/node_modules/
+frontend/insurance-web/dist/
+frontend/insurance-web/.env
+frontend/insurance-web/.env.local
+frontend/insurance-web/.env.development.local
+frontend/insurance-web/.env.test.local
+frontend/insurance-web/.env.production.local
+frontend/insurance-web/coverage/
+.npm
+.eslintcache
+.cache/
+.parcel-cache/
+
+# ============================================================
+# Flutter / Dart
+# ============================================================
+mobile/insurance_mobile/.dart_tool/
+mobile/insurance_mobile/.flutter-plugins
+mobile/insurance_mobile/.flutter-plugins-dependencies
+mobile/insurance_mobile/.packages
+mobile/insurance_mobile/.pub-cache/
+mobile/insurance_mobile/.pub/
+mobile/insurance_mobile/build/
+mobile/insurance_mobile/ios/Pods/
+mobile/insurance_mobile/ios/.symlinks/
+mobile/insurance_mobile/android/.gradle/
+mobile/insurance_mobile/android/captures/
+mobile/insurance_mobile/android/local.properties
+mobile/insurance_mobile/android/GeneratedPluginRegistrant.java
+mobile/insurance_mobile/**/*.g.dart
+mobile/insurance_mobile/**/*.freezed.dart
+
+# ============================================================
+# Environment & secrets
+# ============================================================
+*.env
+*.env.*
+!*.env.example
+appsettings.*.json
+!appsettings.json
+!appsettings.Development.json
+secrets.json
+local.settings.json
+
+# ============================================================
+# OS
+# ============================================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ============================================================
+# IDE
+# ============================================================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
